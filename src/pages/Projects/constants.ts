@@ -18,7 +18,7 @@ export const PROJECTS_DATA: ProjectCardItem[] = [
     video: {
       webm: "/projects/Monogatari.webm",
       mp4: "/projects/Monogatari.mp4",
-      poster: "/projects/Monogatari-poster.jpg",
+      poster: "/projects/Monogatari-poster.webp",
     },
     imageAlt: "Vista previa animada de la plataforma Web3 Monogatari",
     theme: "sage",
@@ -32,7 +32,7 @@ export const PROJECTS_DATA: ProjectCardItem[] = [
       "Dashboard administrativo en React.js para gestión de usuarios y contenidos en plataforma educativa para personas sordas, usado por docentes y coordinadores, más apoyo en integración Angular.",
     footerLabel: "APRENDIA.UPCHIAPAS.EDU.MX",
     href: "https://aprendia.upchiapas.edu.mx",
-    image: "/projects/aprendia.png",
+    image: "/projects/aprendia.webp",
     imageAlt: "Captura del dashboard administrativo de AprendIA",
     theme: "dark",
   },
@@ -55,7 +55,7 @@ export const PROJECTS_DATA: ProjectCardItem[] = [
     description:
       "Sistema OCR con AWS Textract para extracción automática de datos de facturas; frontend en Angular y backend en FastAPI sobre AWS.",
     footerLabel: "ANGULAR · FASTAPI · AWS TEXTRACT",
-    image: "/projects/flecha-amarilla.png",
+    image: "/projects/flecha-amarilla.webp",
     imageAlt: "Captura del sistema de facturación centralizada con OCR",
     theme: "sage",
   },
